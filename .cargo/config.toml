@@ -1,0 +1,3 @@
+# Embute o Visual C++ no .exe: o VCRUNTIME140.dll não vem no Windows.
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]
